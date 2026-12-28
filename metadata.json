@@ -1,0 +1,8 @@
+{
+  "name": "Remix Angel Reiki Workshop | DivyaShakti",
+  "description": "Join the 3-Day Live Online Angel Reiki Healing Program by DivyaShakti Occult Sciences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
